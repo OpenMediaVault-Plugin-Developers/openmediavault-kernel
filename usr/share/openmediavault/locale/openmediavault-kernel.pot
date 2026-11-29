@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-kernel\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-07 12:58+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -54,6 +54,12 @@ msgid "Entry ID"
 msgstr ""
 
 msgid "Family"
+msgstr ""
+
+msgid "GRUB fallback (Set boot kernel missing)"
+msgstr ""
+
+msgid "GRUB fallback (highest version)"
 msgstr ""
 
 msgid "ISO"
@@ -179,5 +185,20 @@ msgstr ""
 msgid "Writing ISO to drive ..."
 msgstr ""
 
+msgid "current"
+msgstr ""
+
+msgid "fallback"
+msgstr ""
+
+msgid "installed"
+msgstr ""
+
+msgid "latest"
+msgstr ""
+
 msgid "omv-extras wiki"
+msgstr ""
+
+msgid "update available"
 msgstr ""
