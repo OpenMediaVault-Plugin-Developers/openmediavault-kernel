@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-kernel\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-07 12:58+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2024-07-16 00:20+0000\n"
 "Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/it/)\n"
@@ -68,6 +68,12 @@ msgstr "ID voce"
 
 msgid "Family"
 msgstr "Famiglia"
+
+msgid "GRUB fallback (Set boot kernel missing)"
+msgstr "GRUB fallback (Imposta il kernel di avvio mancante)"
+
+msgid "GRUB fallback (highest version)"
+msgstr "GRUB fallback (versione più recente)"
 
 msgid "ISO"
 msgstr "ISO"
@@ -204,5 +210,20 @@ msgstr "Scrivi ISO sul disco"
 msgid "Writing ISO to drive ..."
 msgstr "Scrittura dell'ISO sul disco in corso..."
 
+msgid "current"
+msgstr "corrente"
+
+msgid "fallback"
+msgstr "fallback"
+
+msgid "installed"
+msgstr "installato"
+
+msgid "latest"
+msgstr "Più recente"
+
 msgid "omv-extras wiki"
 msgstr "wiki di omv-extras"
+
+msgid "update available"
+msgstr "aggiornamento disponibile"

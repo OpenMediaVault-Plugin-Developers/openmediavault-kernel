@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-kernel\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-07 12:58+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2024-07-16 00:20+0000\n"
 "Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2026\n"
 "Language-Team: Dutch (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/nl/)\n"
@@ -67,6 +67,12 @@ msgstr "Invoer-ID"
 
 msgid "Family"
 msgstr "Familie"
+
+msgid "GRUB fallback (Set boot kernel missing)"
+msgstr "GRUB terugval (Ingestelde boot kernel ontbreekt)"
+
+msgid "GRUB fallback (highest version)"
+msgstr "GRUB terugval (hoogste versie)"
 
 msgid "ISO"
 msgstr "ISO"
@@ -203,5 +209,20 @@ msgstr "ISO schrijven naar apparaat"
 msgid "Writing ISO to drive ..."
 msgstr "ISO schrijven naar apparaat…"
 
+msgid "current"
+msgstr "huidige"
+
+msgid "fallback"
+msgstr "terugval"
+
+msgid "installed"
+msgstr "geïnstalleerd"
+
+msgid "latest"
+msgstr "laatste"
+
 msgid "omv-extras wiki"
 msgstr "omv-extras wiki"
+
+msgid "update available"
+msgstr "update beschikbaar"
