@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-kernel\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-07 15:50+0000\n"
 "PO-Revision-Date: 2024-07-16 00:20+0000\n"
 "Last-Translator: songming <by@songming.me>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
@@ -25,7 +25,7 @@ msgid "Are you sure you want to remove?"
 msgstr "你确定要删除吗？"
 
 msgid "Boot"
-msgstr ""
+msgstr "启动"
 
 msgid "Boot once"
 msgstr "启动一次"
@@ -36,6 +36,8 @@ msgid ""
 "same distribution when none of that version are installed. Replaces any "
 "kernel set with 'Set boot'."
 msgstr ""
+"引导所选系列中最新安装的内核（包括内核更新后的情况）。若指定的版本未安装，则自动回退至同一发行版中最新的内核。此操作会覆盖之前通过“设置引导”（Set "
+"boot）所指定的任何内核。"
 
 msgid "Debian"
 msgstr "Debian"
@@ -44,7 +46,7 @@ msgid "Default"
 msgstr "默认"
 
 msgid "Default reason"
-msgstr ""
+msgstr "默认原因"
 
 msgid "Delete kernel"
 msgstr "删除内核"
@@ -62,13 +64,13 @@ msgid "Entry ID"
 msgstr "输入 ID"
 
 msgid "Family"
-msgstr ""
+msgstr "家族"
 
 msgid "GRUB fallback (Set boot kernel missing)"
-msgstr ""
+msgstr "GRUB 回退（所设定的引导内核缺失）"
 
 msgid "GRUB fallback (highest version)"
-msgstr ""
+msgstr "GRUB 回退（最高版本）"
 
 msgid "ISO"
 msgstr "ISO"
@@ -89,7 +91,7 @@ msgid "Install Proxmox kernel"
 msgstr "安装 Proxmox 内核"
 
 msgid "Install tool"
-msgstr ""
+msgstr "安装工具"
 
 msgid "Installing Debian kernel ..."
 msgstr "安装 Debian 内核中 ..."
@@ -101,7 +103,7 @@ msgid "Installing Proxmox kernel ..."
 msgstr "安装 Proxmox 内核中 ..."
 
 msgid "Installing tool ..."
-msgstr ""
+msgstr "安装工具中 ..."
 
 msgid "Kernel"
 msgstr "Kernel"
@@ -113,7 +115,7 @@ msgid "Name"
 msgstr "名称"
 
 msgid "Only installed tools are listed."
-msgstr ""
+msgstr "仅列出已安装的工具。"
 
 msgid ""
 "Only unused drives are listed. All data on the selected drive will be "
@@ -124,13 +126,13 @@ msgid "Proxmox"
 msgstr "Proxmox"
 
 msgid "Remove"
-msgstr ""
+msgstr "移出"
 
 msgid "Remove non-Proxmox kernels"
 msgstr "删除 non-Proxmox kernels"
 
 msgid "Remove tool"
-msgstr ""
+msgstr "移出工具"
 
 msgid "Removeable"
 msgstr "可删除的"
@@ -139,31 +141,31 @@ msgid "Removing non-Proxmox kernels and headers  ..."
 msgstr "删除 non-Proxmox kernels and headers 中..."
 
 msgid "Removing tool ..."
-msgstr ""
+msgstr "移出工具中 ..."
 
 msgid "Select a device ..."
 msgstr "选择一个设备 ..."
 
 msgid "Select a family ..."
-msgstr ""
+msgstr "选择一个家族 ..."
 
 msgid "Select a tool ..."
-msgstr ""
+msgstr "选择一个工具 ..."
 
 msgid "Select an ISO ..."
 msgstr "选择一个 ISO ..."
 
 msgid "Set"
-msgstr ""
+msgstr "设置"
 
 msgid "Set boot"
 msgstr "设置启动项"
 
 msgid "Set boot family"
-msgstr ""
+msgstr "设置启动家族"
 
 msgid "Setting boot family ..."
-msgstr ""
+msgstr "设置启动家族中 ..."
 
 msgid ""
 "This will ERASE all data on the selected drive and write the ISO to it. Are "
@@ -171,15 +173,15 @@ msgid ""
 msgstr "这将擦除所选磁盘上的所有数据，并将 ISO 写入其中。您确定要继续吗？"
 
 msgid "Tool"
-msgstr ""
+msgstr "工具"
 
 msgid "Tools"
-msgstr ""
+msgstr "工具"
 
 msgid ""
 "Tools are added to the GRUB boot menu. Installing an installed tool "
 "reinstalls or updates it."
-msgstr ""
+msgstr "工具会被添加到 GRUB 引导菜单中。对已安装的工具执行安装操作，会对其进行重新安装或更新。"
 
 msgid "Unset default kernel"
 msgstr "不设定默认内核"
@@ -200,19 +202,19 @@ msgid "Writing ISO to drive ..."
 msgstr "写入 ISO 到设备中 ..."
 
 msgid "current"
-msgstr ""
+msgstr "当前的"
 
 msgid "fallback"
-msgstr ""
+msgstr "回退"
 
 msgid "installed"
-msgstr ""
+msgstr "已安装"
 
 msgid "latest"
-msgstr ""
+msgstr "最新的"
 
 msgid "omv-extras wiki"
 msgstr "omv-extras wiki"
 
 msgid "update available"
-msgstr ""
+msgstr "有可用更新"

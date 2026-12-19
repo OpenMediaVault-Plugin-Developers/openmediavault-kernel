@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-kernel\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-07 15:50+0000\n"
 "PO-Revision-Date: 2024-07-16 00:20+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
@@ -54,7 +54,7 @@ msgid "Delete kernel"
 msgstr "Удалить ядро"
 
 msgid "Delete kernel ..."
-msgstr "Удаление ядра ..."
+msgstr "Удаление ядра…"
 
 msgid "Device"
 msgstr "Устройство"
@@ -70,9 +70,10 @@ msgstr "Семейство"
 
 msgid "GRUB fallback (Set boot kernel missing)"
 msgstr ""
+"Резервный вариант GRUB (ядро, заданное через «Задать загрузку», отсутствует)"
 
 msgid "GRUB fallback (highest version)"
-msgstr ""
+msgstr "Резервный вариант GRUB (наиболее новая версия)"
 
 msgid "ISO"
 msgstr "ISO"
@@ -84,7 +85,7 @@ msgid "Install Debian kernel"
 msgstr "Установить ядро Debian"
 
 msgid "Install Debian kernel headers"
-msgstr "Установить заголовочные файлы Debian"
+msgstr "Установить заголовочные файлы ядра Debian"
 
 msgid "Install Proxmox Kernel"
 msgstr "Установить ядро Proxmox"
@@ -93,19 +94,19 @@ msgid "Install Proxmox kernel"
 msgstr "Установить ядро Proxmox"
 
 msgid "Install tool"
-msgstr "Установочный инструмент"
+msgstr "Установить инструмент"
 
 msgid "Installing Debian kernel ..."
-msgstr "Установка ядра Debian ..."
+msgstr "Установка ядра Debian…"
 
 msgid "Installing Debian kernel headers ..."
-msgstr "Установка заголовочных файлов Debian ..."
+msgstr "Установка заголовочных файлов ядра Debian…"
 
 msgid "Installing Proxmox kernel ..."
-msgstr "Установка ядра Proxmox ..."
+msgstr "Установка ядра Proxmox…"
 
 msgid "Installing tool ..."
-msgstr "Установка инструмента ..."
+msgstr "Установка инструмента…"
 
 msgid "Kernel"
 msgstr "Ядро"
@@ -133,7 +134,7 @@ msgid "Remove"
 msgstr "Удалить"
 
 msgid "Remove non-Proxmox kernels"
-msgstr "Удалить не-Proxmox ядра"
+msgstr "Удалить ядра, отличные от Proxmox"
 
 msgid "Remove tool"
 msgstr "Удалить инструмент"
@@ -142,22 +143,22 @@ msgid "Removeable"
 msgstr "Съёмный"
 
 msgid "Removing non-Proxmox kernels and headers  ..."
-msgstr "Удаление не-Proxmox ядер и заголовочных файлов ..."
+msgstr "Удаление ядер, отличных от Proxmox, и заголовочных файлов ядра…"
 
 msgid "Removing tool ..."
-msgstr "Удаление инструмента ..."
+msgstr "Удаление инструмента…"
 
 msgid "Select a device ..."
-msgstr "Выберите устройство ..."
+msgstr "Выберите устройство…"
 
 msgid "Select a family ..."
-msgstr "Выберите семейство ..."
+msgstr "Выберите семейство…"
 
 msgid "Select a tool ..."
-msgstr "Выберите инструмент ..."
+msgstr "Выберите инструмент…"
 
 msgid "Select an ISO ..."
-msgstr "Выберите ISO ..."
+msgstr "Выберите ISO…"
 
 msgid "Set"
 msgstr "Задать"
@@ -169,7 +170,7 @@ msgid "Set boot family"
 msgstr "Задать семейство загрузки"
 
 msgid "Setting boot family ..."
-msgstr "Задание семейства загрузки ..."
+msgstr "Задание семейства загрузки…"
 
 msgid ""
 "This will ERASE all data on the selected drive and write the ISO to it. Are "
@@ -188,17 +189,17 @@ msgid ""
 "Tools are added to the GRUB boot menu. Installing an installed tool "
 "reinstalls or updates it."
 msgstr ""
-"Инструменты добавляются в меню загрузки GRUB. Повторная установка уже "
-"установленного переустанавливает или обновляет его."
+"Инструменты добавляются в меню загрузки GRUB. Если установить уже "
+"установленный инструмент, он будет переустановлен или обновлён."
 
 msgid "Unset default kernel"
-msgstr "Снять ядро по умолчанию"
+msgstr "Сбросить ядро по умолчанию"
 
 msgid "Update GRUB"
 msgstr "Обновить GRUB"
 
 msgid "Updating GRUB ..."
-msgstr "Обновление GRUB ..."
+msgstr "Обновление GRUB…"
 
 msgid "Write"
 msgstr "Записать"
@@ -207,22 +208,22 @@ msgid "Write ISO to drive"
 msgstr "Записать ISO на диск"
 
 msgid "Writing ISO to drive ..."
-msgstr "Запись ISO на диск ..."
+msgstr "Запись ISO на диск…"
 
 msgid "current"
-msgstr ""
+msgstr "текущее"
 
 msgid "fallback"
-msgstr ""
+msgstr "резервное"
 
 msgid "installed"
-msgstr ""
+msgstr "установлено"
 
 msgid "latest"
-msgstr ""
+msgstr "последняя версия"
 
 msgid "omv-extras wiki"
 msgstr "Вики omv-extras"
 
 msgid "update available"
-msgstr ""
+msgstr "доступно обновление"
