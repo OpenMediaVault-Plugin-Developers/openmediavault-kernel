@@ -1,3 +1,13 @@
+openmediavault-kernel (8.1.2) stable; urgency=low
+
+  * Update clonezilla to 3.3.5-7
+  * Update gparted live to 1.8.1-6
+  * Update systemrescue to 13.04 and download it from the
+    system-rescue.org CDN
+  * Fix ISO install on systems without /etc/default/keyboard
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Sat, 19 Dec 2026 22:17:01 +0000
+
 openmediavault-kernel (8.1.1) stable; urgency=low
 
   * Add Proxmox 7.3 kernel install option
