@@ -5,31 +5,32 @@
 # 
 # Translators:
 # Raul Fernandez Garcia <raulfg3@gmail.com>, 2024
-# Chente OMV, 2026
+# Jorge Giménez, 2026
+# Heather Freelig, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-kernel\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-07 15:50+0000\n"
 "PO-Revision-Date: 2024-07-16 00:20+0000\n"
-"Last-Translator: Chente OMV, 2026\n"
-"Language-Team: Spanish (Spain) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/es_ES/)\n"
+"Last-Translator: Heather Freelig, 2026\n"
+"Language-Team: Spanish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es_ES\n"
+"Language: es\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 msgid "Are you sure you want to remove?"
-msgstr "¿Esta seguro de que desea borrarlo?"
+msgstr "¿Está seguro de que desea eliminarlo?"
 
 msgid "Boot"
-msgstr ""
+msgstr "Arranque"
 
 msgid "Boot once"
-msgstr "Arrancar una vez"
+msgstr "Arrancar una sola vez"
 
 msgid ""
 "Boots the newest installed kernel of the selected family, including after "
@@ -37,183 +38,194 @@ msgid ""
 "same distribution when none of that version are installed. Replaces any "
 "kernel set with 'Set boot'."
 msgstr ""
+"Arranca el kernel más reciente instalado de la familia seleccionada, incluso"
+" después de las actualizaciones del kernel. Una versión específica recurre "
+"al kernel más reciente de la misma distribución cuando no hay ninguna "
+"versión de esa instalada. Reemplaza cualquier kernel establecido con "
+"'Establecer como arranque'."
 
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 msgid "Default"
-msgstr "Por fedecto"
+msgstr "Predeterminado"
 
 msgid "Default reason"
-msgstr ""
+msgstr "Motivo predeterminado"
 
 msgid "Delete kernel"
-msgstr "Eliminar Kernel"
+msgstr "Eliminar kernel"
 
 msgid "Delete kernel ..."
-msgstr "Eliminando Kernel ..."
+msgstr "Eliminando kernel ..."
 
 msgid "Device"
-msgstr ""
+msgstr "Dispositivo"
 
 msgid "Docs"
-msgstr "Docs"
+msgstr "Documentación"
 
 msgid "Entry ID"
-msgstr ""
+msgstr "ID de entrada"
 
 msgid "Family"
-msgstr ""
+msgstr "Familia"
 
 msgid "GRUB fallback (Set boot kernel missing)"
-msgstr ""
+msgstr "Alternativa de GRUB (falta el kernel establecido como arranque)"
 
 msgid "GRUB fallback (highest version)"
-msgstr ""
+msgstr "Alternativa de GRUB (versión más alta)"
 
 msgid "ISO"
-msgstr ""
+msgstr "ISO"
 
 msgid "Install"
-msgstr ""
+msgstr "Instalar"
 
 msgid "Install Debian kernel"
-msgstr ""
+msgstr "Instalar kernel de Debian"
 
 msgid "Install Debian kernel headers"
-msgstr ""
+msgstr "Instalar encabezados del kernel de Debian"
 
 msgid "Install Proxmox Kernel"
-msgstr ""
+msgstr "Instalar Kernel de Proxmox"
 
 msgid "Install Proxmox kernel"
-msgstr ""
+msgstr "Instalar kernel de Proxmox"
 
 msgid "Install tool"
-msgstr ""
+msgstr "Instalar herramienta"
 
 msgid "Installing Debian kernel ..."
-msgstr ""
+msgstr "Instalando kernel de Debian ..."
 
 msgid "Installing Debian kernel headers ..."
-msgstr ""
+msgstr "Instalando encabezados del kernel de Debian ..."
 
 msgid "Installing Proxmox kernel ..."
-msgstr ""
+msgstr "Instalando kernel de Proxmox ..."
 
 msgid "Installing tool ..."
-msgstr ""
+msgstr "Instalando herramienta ..."
 
 msgid "Kernel"
 msgstr "Kernel"
 
 msgid "Kernel Version"
-msgstr ""
+msgstr "Versión del kernel"
 
 msgid "Name"
 msgstr "Nombre"
 
 msgid "Only installed tools are listed."
-msgstr ""
+msgstr "Solo se muestran las herramientas instaladas."
 
 msgid ""
 "Only unused drives are listed. All data on the selected drive will be "
 "erased."
 msgstr ""
+"Solo se muestran las unidades sin usar. Se borrarán todos los datos de la "
+"unidad seleccionada."
 
 msgid "Proxmox"
 msgstr "Proxmox"
 
 msgid "Remove"
-msgstr ""
+msgstr "Eliminar"
 
 msgid "Remove non-Proxmox kernels"
-msgstr "Eliminar Kernels no Proxmox "
+msgstr "Eliminar kernels que no sean de Proxmox"
 
 msgid "Remove tool"
-msgstr ""
+msgstr "Eliminar herramienta"
 
 msgid "Removeable"
-msgstr "Eliminables"
+msgstr "Eliminable"
 
 msgid "Removing non-Proxmox kernels and headers  ..."
-msgstr "Eliminando los kernels no-Proxmox y las cabeceras ..."
+msgstr "Eliminando kernels y encabezados que no sean de Proxmox ..."
 
 msgid "Removing tool ..."
-msgstr ""
+msgstr "Eliminando herramienta ..."
 
 msgid "Select a device ..."
-msgstr ""
+msgstr "Seleccione un dispositivo ..."
 
 msgid "Select a family ..."
-msgstr ""
+msgstr "Seleccione una familia ..."
 
 msgid "Select a tool ..."
-msgstr ""
+msgstr "Seleccione una herramienta ..."
 
 msgid "Select an ISO ..."
-msgstr ""
+msgstr "Seleccione una ISO ..."
 
 msgid "Set"
-msgstr ""
+msgstr "Establecer"
 
 msgid "Set boot"
 msgstr "Establecer como arranque"
 
 msgid "Set boot family"
-msgstr ""
+msgstr "Establecer familia de arranque"
 
 msgid "Setting boot family ..."
-msgstr ""
+msgstr "Estableciendo familia de arranque ..."
 
 msgid ""
 "This will ERASE all data on the selected drive and write the ISO to it. Are "
 "you sure you want to continue?"
 msgstr ""
+"Esto BORRARÁ todos los datos de la unidad seleccionada y escribirá la ISO en"
+" ella. ¿Está seguro de que desea continuar?"
 
 msgid "Tool"
-msgstr ""
+msgstr "Herramienta"
 
 msgid "Tools"
-msgstr ""
+msgstr "Herramientas"
 
 msgid ""
 "Tools are added to the GRUB boot menu. Installing an installed tool "
 "reinstalls or updates it."
 msgstr ""
+"Las herramientas son añadidas al menú de arranque de GRUB. Instalar una "
+"herramienta ya instalada la reinstala o la actualiza."
 
 msgid "Unset default kernel"
-msgstr ""
+msgstr "Anular kernel predeterminado"
 
 msgid "Update GRUB"
-msgstr ""
+msgstr "Actualizar GRUB"
 
 msgid "Updating GRUB ..."
-msgstr ""
+msgstr "Actualizando GRUB ..."
 
 msgid "Write"
-msgstr ""
+msgstr "Escribir"
 
 msgid "Write ISO to drive"
-msgstr ""
+msgstr "Escribir ISO en la unidad"
 
 msgid "Writing ISO to drive ..."
-msgstr ""
+msgstr "Escribiendo ISO en la unidad ..."
 
 msgid "current"
-msgstr ""
+msgstr "actual"
 
 msgid "fallback"
-msgstr ""
+msgstr "alternativa"
 
 msgid "installed"
-msgstr ""
+msgstr "instalado"
 
 msgid "latest"
-msgstr ""
+msgstr "más reciente"
 
 msgid "omv-extras wiki"
-msgstr "omv-extras wiki"
+msgstr "wiki de omv-extras"
 
 msgid "update available"
-msgstr ""
+msgstr "actualización disponible"
