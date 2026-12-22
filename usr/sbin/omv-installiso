@@ -35,7 +35,7 @@ ISO_PATH="/boot${subdir:+/${subdir%/}}"
 
 declare -A VERSIONS=(
   ["clonezilla"]="3.3.5-7"
-  ["finnix"]="251"
+  ["finnix"]="252"
   ["gpartedlive"]="1.8.1-6"
   ["sysresccd"]="13.04"
 )
@@ -63,7 +63,7 @@ declare -A URLS=(
 
 declare -A CHECKSUMS=(
   ["clonezilla"]="4e45d76586bfdfa41490141d5f416cfe8d84b9f655a572acd40001b24f123573"
-  ["finnix"]="a635a75a155d8640956c5640fc49268b4a89ce7013fdc7d19f1dfdc8529e9a9e"
+  ["finnix"]="7c4fb36630b689e7d54c3d46a07d2cd5301fd587b4f58aa08891298cb51c902b"
   ["gpartedlive"]="d789c38779f0d6f7026c12f44c2c52a04f66e28a1aea7d51f3045ad1bbf28411"
   ["sysresccd"]="0bceef177de6a39b7088a2625ab9100b953470d02948a03fe81f5ee9dba68938"
 )

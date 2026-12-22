@@ -1,3 +1,9 @@
+openmediavault-kernel (8.1.3) stable; urgency=low
+
+  * Update finnix to 252
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Tue, 22 Dec 2026 19:14:23 +0000
+
 openmediavault-kernel (8.1.2) stable; urgency=low
 
   * Update clonezilla to 3.3.5-7
